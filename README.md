@@ -94,6 +94,8 @@ simple-web-server/
 
 ### DemoApplication.java
 
+```
+
 package com.example.demo;
 
 import org.springframework.boot.SpringApplication;
@@ -107,7 +109,13 @@ public class DemoApplication {
 }
 
 
+```
+
+
 ### HelloController.java
+
+```
+
 package com.example.demo;
 
 import org.springframework.web.bind.annotation.GetMapping;
@@ -122,14 +130,28 @@ public class HelloController {
     }
 }
 
+```
+
 
 ### application.properties:
 
+```
  server.port=8081
+```
 
 
 
+## Output:
 
-Output:
+NAME: CLARISSA K
+REG NO: 212224230047
 
 
+
+<img width="1917" height="1020" alt="645406111-af42eddc-be05-4b38-8dda-1a12b84aaeb3" src="https://github.com/user-attachments/assets/e9bd07db-41cf-4dc4-b893-ba03855b1252" />
+
+
+## Result:
+
+
+Thus, the Simple Web Server was successfully developed using Spring Boot. The application was able to handle basic HTTP requests through RESTful endpoints and return appropriate responses for the requested URLs.
